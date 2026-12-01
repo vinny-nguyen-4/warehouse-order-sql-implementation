@@ -1,0 +1,6 @@
+issue,metric,broken,fixed
+ISS-01,unit_fill_rate,0.9623,0.9439
+ISS-02,on_time_rate,0.9074,0.8854
+ISS-03,units_on_hand,126108.0,131469.0
+ISS-04,expired_units_allocated,52.0,0.0
+ISS-05,on_time_rate,0.2988,0.8854

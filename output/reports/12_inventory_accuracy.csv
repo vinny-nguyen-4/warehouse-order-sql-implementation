@@ -1,0 +1,4 @@
+zone,counts,exact_match_rate,within_2pct_rate,net_variance_units
+A,258,0.9147,0.9225,-32.0
+B,287,0.9199,0.9199,-51.0
+R,955,0.8942,0.9581,-101.0

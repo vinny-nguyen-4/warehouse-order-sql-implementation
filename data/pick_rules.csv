@@ -1,0 +1,4 @@
+item_class,allocation_rule
+Food,FEFO
+Apparel,FIFO
+Gear,FIFO

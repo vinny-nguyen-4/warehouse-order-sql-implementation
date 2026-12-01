@@ -1,0 +1,11 @@
+{
+  "orders": 5000,
+  "order_lines": 13343,
+  "unit_fill_rate": 0.9439,
+  "on_time_rate": 0.8854,
+  "pick_faces_needing_replenishment": 95,
+  "open_orders": 121,
+  "wholesale_orders_held": 7,
+  "units_allocated": 2786,
+  "overall_exact_count_rate": 0.9026
+}

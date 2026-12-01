@@ -1,0 +1,7 @@
+customer_type,month,orders_due,not_shipped,on_time_rate
+DTC,2026-06-01,1285,30.0,0.8856
+DTC,2026-07-01,1366,27.0,0.8931
+DTC,2026-08-01,1360,46.0,0.8765
+Wholesale,2026-06-01,324,4.0,0.8858
+Wholesale,2026-07-01,333,8.0,0.8829
+Wholesale,2026-08-01,332,6.0,0.8916
